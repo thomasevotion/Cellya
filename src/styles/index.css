@@ -1,0 +1,105 @@
+@import 'tailwindcss';
+@config '../../tailwind.config.js';
+
+:root {
+  color: #5D1F60;
+  background: #ffffff;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background:
+    radial-gradient(circle at 18% 15%, rgba(5, 162, 217, 0.12), transparent 28rem),
+    radial-gradient(circle at 78% 0%, rgba(230, 85, 123, 0.1), transparent 24rem),
+    #ffffff;
+}
+
+body.reduce-motion *,
+body.reduce-motion *::before,
+body.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  scroll-behavior: auto !important;
+  transition-duration: 0.01ms !important;
+}
+
+a {
+  color: inherit;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid #05a2d9;
+  outline-offset: 4px;
+}
+
+.star-field {
+  background-image:
+    radial-gradient(circle, rgba(11, 28, 115, 0.14) 1px, transparent 1px),
+    radial-gradient(circle, rgba(5, 162, 217, 0.16) 1px, transparent 1px);
+  background-position:
+    0 0,
+    35px 55px;
+  background-size:
+    90px 90px,
+    120px 120px;
+}
+h1, h2, h3, h4, h5, h6 {
+  /* Le Rose de la charte Immersia */
+  color: #E6557B; 
+}
+p, small, .sous-texte {
+  /* Le Noir de la charte Immersia */
+  color: #000000; 
+}
+.bg-immersia-primary {
+  background-color: #5D1F60;
+}
+button, 
+.bouton,
+a.bouton {
+  /* Fond Bleu Foncé de la charte Immersia */
+  background-color: #0B1C73; 
+  
+  /* Texte en blanc pour un contraste parfait */
+  color: #FFFFFF; 
+  
+  /* Un peu de mise en forme basique si Tailwind ne l'a pas déjà fait */
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px; /* Pour des boutons très arrondis, ou 0.5rem pour des coins doux */
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* L'effet au survol de la souris */
+button:hover, 
+.bouton:hover,
+a.bouton:hover {
+  /* Fond Bleu Clair de la charte Immersia au survol */
+  background-color: #05A2D9; 
+}
+footer {
+  color: #FFFFFF;
+}
+footer p {
+  color: #FFFFFF;
+}
+address p {
+  color: #FFFFFF;
+}
